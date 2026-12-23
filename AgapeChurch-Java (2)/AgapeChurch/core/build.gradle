@@ -1,0 +1,17 @@
+plugins { id 'java-library' }
+sourceCompatibility = JavaVersion.VERSION_1_8
+targetCompatibility = JavaVersion.VERSION_1_8
+def gerados = layout.buildDirectory.dir('gerados/java')
+sourceSets.main.java.srcDirs = ['src', gerados.get().asFile]
+tasks.register('empacotar', Exec) {
+    inputs.dir 'media'
+    inputs.dir 'ui'
+    inputs.file '../tools/Empacotar.java'
+    outputs.dir gerados
+    commandLine new File(System.getProperty('java.home'), 'bin/' + (System.getProperty('os.name').startsWith('Windows') ? 'java.exe' : 'java')), '-Dfile.encoding=UTF-8',
+        file('../tools/Empacotar.java'), projectDir, gerados.get().asFile
+}
+tasks.named('compileJava') {
+    dependsOn 'empacotar'
+    options.encoding = 'UTF-8'
+}

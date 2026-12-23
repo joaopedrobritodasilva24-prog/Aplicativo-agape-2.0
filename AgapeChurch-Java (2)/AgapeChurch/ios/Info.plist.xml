@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleName</key><string>AgapeChurch</string>
+    <key>CFBundleDisplayName</key><string>Ágape Church</string>
+    <key>CFBundleExecutable</key><string>AgapeChurch</string>
+    <key>CFBundleIcons</key>
+    <dict><key>CFBundlePrimaryIcon</key><dict>
+        <key>CFBundleIconFiles</key><array><string>AppIcon60x60</string></array>
+    </dict></dict>
+    <key>CFBundleIdentifier</key><string>br.nascipradeus.referencia</string>
+    <key>CFBundlePackageType</key><string>APPL</string>
+    <key>CFBundleDevelopmentRegion</key><string>pt_BR</string>
+    <key>CFBundleShortVersionString</key><string>1.0</string>
+    <key>CFBundleVersion</key><string>1</string>
+    <key>CFBundleInfoDictionaryVersion</key><string>6.0</string>
+    <key>LSRequiresIPhoneOS</key><true/>
+    <key>UIDeviceFamily</key><array><integer>1</integer></array>
+    <key>NSPhotoLibraryUsageDescription</key><string>Escolha uma imagem de capa para a publicação da igreja.</string>
+    <key>NSCameraUsageDescription</key><string>Tire uma foto para a publicação da igreja.</string>
+    <key>UILaunchScreen</key><dict/>
+    <key>UIUserInterfaceStyle</key><string>Light</string>
+    <key>UISupportedInterfaceOrientations</key>
+    <array><string>UIInterfaceOrientationPortrait</string></array>
+    <key>UIApplicationSceneManifest</key>
+    <dict>
+        <key>UIApplicationSupportsMultipleScenes</key><false/>
+        <key>UISceneConfigurations</key>
+        <dict>
+            <key>UIWindowSceneSessionRoleApplication</key>
+            <array>
+                <dict>
+                    <key>UISceneConfigurationName</key><string>Principal</string>
+                    <key>UISceneClassName</key><string>UIWindowScene</string>
+                    <key>UISceneDelegateClassName</key><string>AgapeCena</string>
+                </dict>
+            </array>
+        </dict>
+    </dict>
+</dict>
+</plist>
