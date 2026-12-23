@@ -1,0 +1,82 @@
+ÁGAPE CHURCH  |  VÁRIOS CELULARES
+=================================
+
+Abra o mesmo endereço do servidor em todos os celulares. O arquivo
+AgapeChurch.html aberto diretamente é só uma prévia individual.
+Os cadastros feitos na prévia ficam separados dos do servidor.
+
+1. TESTE PELO WI-FI  |  WINDOWS
+--------------------------------
+• Extraia todo o ZIP. Use um computador com JDK 17 ou 21 completo.
+• Ligue o computador e dois celulares à mesma rede privada de confiança.
+  Abra a pasta AgapeChurch e clique duas vezes em Iniciar-WiFi.bat.
+• Se aparecer mais de um endereço, escolha o IPv4 do Wi-Fi. Para ver esse
+  número, digite ipconfig no Prompt de Comando e veja o adaptador Wi-Fi.
+  Se o Windows perguntar, permita o Java somente em redes privadas.
+• Abra no Chrome ou Safari de cada celular o endereço completo impresso
+  na janela, incluindo http:// e a porta. Mantenha o computador ligado
+  e a janela aberta. O endereço pode mudar ao reconectar o computador.
+• Use somente nomes, e-mails e senhas fictícios. Esse teste usa HTTP
+  sem criptografia. Não exponha a porta do computador à internet.
+• Crie uma conta diferente em cada celular. Em Mais → Discipulado, procure
+  o outro nome e marque um horário futuro. No segundo celular, abra o sino
+  e aceite ou recuse. Confira a resposta no primeiro.
+• Abra o mesmo endereço no computador. Entre como adm com a senha
+  temporária que aparece na janela. Publique um evento em Agenda e veja
+  se os dois celulares o recebem. A senha muda a cada início desse teste.
+• Ctrl+C encerra o serviço. Os dados de teste continuam em
+  %USERPROFILE%\.agape-church-wifi-teste e ficam separados da hospedagem.
+
+Se não abrir, verifique o endereço no computador, a permissão do firewall
+para a rede privada e se o Wi-Fi permite comunicação entre aparelhos.
+Evite rede de visitantes, VPN e dados móveis durante esse teste.
+
+2. USAR PELA INTERNET  |  UMA OPÇÃO DE HOSPEDAGEM
+--------------------------------------------------
+A hospedagem ainda precisa ser ativada. O modelo do Render incluído usa
+serviço e disco pagos. Nenhuma contratação foi feita.
+
+1) Coloque o conteúdo da pasta AgapeChurch em um repositório privado no
+   GitHub. Dockerfile, render.yaml e a pasta core devem ficar na raiz.
+   Inclua os arquivos ocultos .gitignore e .dockerignore. Não envie a
+   pasta de dados, senhas, arquivos .env ou chaves.
+2) Em https://dashboard.render.com, escolha New → Blueprint, conecte o
+   repositório e confira o arquivo render.yaml. Em AGAPE_SENHA_ADM, defina
+   uma senha forte e exclusiva de 12 a 128 caracteres. Guarde-a em local
+   seguro. Confira o custo do serviço Starter e do disco de 1 GB antes de
+   confirmar. Mantenha uma instância e o disco em /dados.
+3) Ao terminar a publicação, abra o endereço HTTPS mostrado pelo serviço.
+   O caminho /versao nesse endereço deve exibir o identificador da versão.
+   Entre como adm com a senha que você definiu e teste com duas contas
+   fictícias. Confira se um evento continua lá após reiniciar o serviço.
+4) Antes de usar dados reais, revise as permissões e o cadastro aberto,
+   que ainda não confirma e-mail ou vínculo com a igreja. Defina quem
+   administra o sistema e faça backups privados. Veja o README.md para
+   configurar os e-mails de discipulado e a leitura bíblica integrada.
+5) Compartilhe o mesmo endereço HTTPS com os membros. Visitem esse link
+   no Android pelo Chrome e usem o menu de instalação. No iPhone, abram
+   pelo Safari, toquem em Compartilhar → Adicionar à Tela de Início e
+   escolham abrir como app, se essa opção estiver disponível. Faça o
+   login pelo ícone instalado e marque Manter conectado no aparelho pessoal.
+
+3. QUANDO HOUVER NOVIDADES
+-----------------------------
+• Postagens, eventos e cursos salvos no painel chegam aos apps conectados.
+  Se o app estiver fechado, os dados aparecem quando for aberto novamente.
+• Se você alterar a interface em core, envie as mudanças à mesma ramificação
+  do repositório. O serviço configurado recompila a página. Para testar
+  no Wi-Fi após uma mudança em core, execute Publicar-Interface.bat.
+• Quando uma nova interface estiver disponível com o app aberto, toque em
+  Atualizar agora. Salve o que estiver editando antes de confirmar. Agora
+  não adia o aviso por 30 minutos na tela aberta. Ao abrir pelo endereço
+  novamente, a versão disponível já será carregada.
+• Os membros não precisam baixar este ZIP. A versão web precisa de conexão.
+  APK e IPA já instalados em modo local exigem uma primeira versão ligada
+  ao servidor. Alterações nativas continuam dependendo da distribuição pela
+  loja. Consulte README.md para detalhes e limites.
+
+Referências
+https://render.com/docs/infrastructure-as-code
+https://render.com/docs/disks
+https://support.google.com/chrome/answer/9658361?hl=pt-BR
+https://support.apple.com/pt-br/guide/iphone/iph42ab2f3a7/ios
