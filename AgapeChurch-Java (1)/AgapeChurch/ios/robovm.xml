@@ -1,0 +1,20 @@
+<config>
+    <executableName>AgapeChurch</executableName>
+    <mainClass>br.nascipradeus.ios.Inicio</mainClass>
+    <os>ios</os>
+    <target>ios</target>
+    <iosInfoPList>Info.plist.xml</iosInfoPList>
+    <resources>
+        <resource><directory>resources</directory></resource>
+    </resources>
+    <forceLinkClasses>
+        <pattern>br.nascipradeus.ios.**</pattern>
+    </forceLinkClasses>
+    <frameworks>
+        <framework>UIKit</framework>
+        <framework>Foundation</framework>
+        <framework>CoreGraphics</framework>
+        <framework>WebKit</framework>
+        <framework>SafariServices</framework>
+    </frameworks>
+</config>

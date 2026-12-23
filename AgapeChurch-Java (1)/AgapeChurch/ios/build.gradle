@@ -1,0 +1,24 @@
+buildscript {
+    repositories { mavenCentral(); gradlePluginPortal() }
+    dependencies { classpath 'com.mobidevelop.robovm:robovm-gradle-plugin:2.3.26' }
+}
+apply plugin: 'java'
+apply plugin: 'robovm'
+
+repositories { mavenCentral() }
+sourceCompatibility = JavaVersion.VERSION_1_8
+targetCompatibility = JavaVersion.VERSION_1_8
+tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }
+
+dependencies {
+    implementation project(':core')
+    implementation 'com.mobidevelop.robovm:robovm-rt:2.3.26'
+    implementation 'com.mobidevelop.robovm:robovm-objc:2.3.26'
+    implementation 'com.mobidevelop.robovm:robovm-cocoatouch:2.3.26'
+}
+robovm {
+    configFile = file('robovm.xml')
+}
+tasks.matching { it.name in ['launchIPhoneSimulator','launchIOSDevice','createIPA'] }.configureEach {
+    dependsOn 'classes', ':core:jar'
+}
